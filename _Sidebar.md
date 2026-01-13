@@ -1,1 +1,1 @@
-# Fit Neatly Into Observability
+# Observability
